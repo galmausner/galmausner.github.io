@@ -223,6 +223,15 @@ img{display:block;max-width:100%}h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:
 .S .cta .btn:hover{background:var(--pop);color:var(--onpop);transform:translate(4px,-4px);box-shadow:-6px 6px 0 var(--bg)}
 .S .foot{background:var(--bg)}.S .tl{display:flex;flex-wrap:wrap;gap:6px}.S .tl span{border:1px solid var(--ink);padding:3px 10px}.S .tl span:hover{background:var(--pop);color:var(--onpop)}.S .tl span:nth-child(even):hover{background:var(--pop);color:var(--onpop)}
 @media (max-width:820px){.S .hero .disc{width:60%;left:4%;top:auto;bottom:70px}.S .sd{max-width:none;margin-inline-start:0}.S .duo{grid-template-columns:1fr;gap:40px}.S .links a{padding:4px 8px}.S .pjs{gap:38px 24px}.S .c1,.S .c2,.S .c3,.S .e1{width:200px;height:200px}.S .h1,.S .h2{display:none}.S .idx a{padding:10px 14px;font-size:14px}.S .stats li{flex:1 1 auto}}
+/* phone: hero like desktop - the red square and the outlined "עורכת" sit right behind the photo (same grid cell) */
+@media (max-width:820px){.S .hero .count{grid-row:1}.S .hero h1{grid-row:2}.S .hero .lead{grid-row:3}.S .hero .btn{grid-row:4}
+ .S .hero .portrait{grid-row:5;grid-column:1;margin-top:46px}.S .hero .stats{grid-row:6}
+ .S .hero .disc{position:relative;grid-row:5;grid-column:1;align-self:start;justify-self:end;width:58%;left:auto;right:-4px;top:12px;bottom:auto}
+ .S .hero .ghost{position:relative;grid-row:5;grid-column:1;align-self:start;justify-self:start;top:-6px;left:-6px;font-size:clamp(110px,34vw,230px);z-index:0}
+ /* section index: all five links on one row */
+ .S .idx .in{flex-wrap:nowrap;padding-inline:0}.S .idx a{flex:1 1 auto;text-align:center;white-space:nowrap;padding:11px 3px;font-size:clamp(10px,2.95vw,14px)}.S .idx a:first-child{border-inline-start:0}
+ /* footer software tags: one row */
+ .S .tl{flex-wrap:nowrap;gap:4px}.S .tl span{white-space:nowrap;padding:3px 5px;letter-spacing:0;font-size:clamp(8px,2.45vw,11px)}}
 </style>
 </head>
 <body>
